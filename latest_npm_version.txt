@@ -1,2 +1,2 @@
-openchamber=2.11.2
+openchamber=2.12.0
 opencode=2.6.7
